@@ -1,1 +1,7 @@
-ruff
+requests==2.32.3
+pytest==8.3.4
+ruff==0.8.4
+beautifulsoup4==4.15.0
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
